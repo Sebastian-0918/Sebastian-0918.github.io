@@ -18,7 +18,7 @@
  "journals": {
   "rea":   {"ko": "부동산분석", "en": "Journal of Real Estate Analysis"},
   "rec":   {"ko": "부동산융복합연구", "en": "Journal of Real Estate Convergence"},
-  "kres":  {"ko": "대한부동산학회지", "en": "Journal of the Korean Real Estate Society"},
+  "kres":  {"ko": "대한부동산학회지", "en": "Journal of the Korea Real Estate Society (대한부동산학회지)"},
   "hfr":   {"ko": "주택금융연구", "en": "Housing Finance Research"},
   "huf":   {"ko": "주택도시금융연구", "en": "Journal of Housing and Urban Finance"},
   "lhr":   {"ko": "토지주택연구", "en": "Land and Housing Review"},
@@ -210,10 +210,10 @@
  ],
 
  "certs": [
-  {"date": "2024.06", "name_ko": "투자자산운용사", "name_en": "Certified Investment Manager",
+  {"date": "2024.06", "name_ko": "투자자산운용사", "name_en": "Investment Manager (투자자산운용사)",
    "by_ko": "금융투자협회", "by_en": "Korea Financial Investment Association"},
-  {"date": "2018.04", "name_ko": "빌딩경영관리사", "name_en": "Certified Building Manager",
-   "by_ko": "한국산업교육원", "by_en": "Korea Industrial Education Institute"}
+  {"date": "2018.04", "name_ko": "빌딩경영관리사", "name_en": "Building Management Specialist (빌딩경영관리사)",
+   "by_ko": "한국산업교육원", "by_en": "Korea Industrial Education Institute (한국산업교육원)"}
  ],
 
  "education": [
