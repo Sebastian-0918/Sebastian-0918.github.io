@@ -1,0 +1,283 @@
+{
+ "site_url": "https://sebastian-0918.github.io/",
+ "email": "ksc95350793@gmail.com",
+ "orcid": "0009-0006-2885-7374",
+ "photo": "",
+ "updated": "2026-12-17",
+ "extra_links": [],
+
+ "people": {
+  "me":    {"en": "SungChan Kim",   "ko": "김성찬"},
+  "sung":  {"en": "Joo Han Sung",   "ko": "성주한"},
+  "kimyi": {"en": "Yeong Il Kim",   "ko": "김영일"},
+  "kimmj": {"en": "Min Ji Kim",     "ko": "김민지"},
+  "bae":   {"en": "Ui Han Bae",     "ko": "배의한"},
+  "yoo":   {"en": "Seon-Jong Yoo",  "ko": "유선종"}
+ },
+
+ "journals": {
+  "rea":   {"ko": "부동산분석", "en": "Journal of Real Estate Analysis"},
+  "rec":   {"ko": "부동산융복합연구", "en": "Journal of Real Estate Convergence"},
+  "kres":  {"ko": "대한부동산학회지", "en": "Journal of the Korean Real Estate Society"},
+  "hfr":   {"ko": "주택금융연구", "en": "Housing Finance Research"},
+  "huf":   {"ko": "주택도시금융연구", "en": "Journal of Housing and Urban Finance"},
+  "lhr":   {"ko": "토지주택연구", "en": "Land and Housing Review"},
+  "reik":  {"ko": "주거환경", "en": "Journal of the Residential Environment Institute of Korea"},
+  "as":    {"ko": "감정평가학논집", "en": "Appraisal Studies"},
+  "kremr": {"ko": "부동산경영", "en": "Journal of the Korea Real Estate Management Review"}
+ },
+
+ "papers": [
+  {"authors": ["me"], "journal": "hfr", "date": "2026.12", "vol": "10", "iss": "2", "forthcoming": true,
+   "ko": "주택저당증권(Mortgage-Backed Securities, MBS) 조기상환의 결정요인과 차환유인의 비대칭 반응",
+   "en": "Mortgage-Backed Securities (MBS) Prepayment Determinants and the Asymmetric Response to Refinancing Incentive"},
+
+  {"authors": ["me"], "journal": "rea", "date": "2026.04", "vol": "12", "iss": "1", "pages": "37-58",
+   "doi": "10.30902/jrea.2026.12.1.37", "kci": "ART003334934",
+   "ko": "서울·경기·인천 주택유형 간 월세화 전이 분석: 전세 대비 월세거래량을 중심으로",
+   "en": "Analysis of Monthly Rent Transition Spillovers among Housing Types in Seoul, Gyeonggi, and Incheon: Focusing on the Monthly Rent Share"},
+
+  {"authors": ["kimyi", "me", "sung"], "journal": "rec", "date": "2026.03", "vol": "6", "iss": "1", "pages": "157-178",
+   "kci": "ART003319192",
+   "ko": "재개발사업 리스크의 상대적 중요도에 관한 연구: 창원특례시의 마산을 중심으로",
+   "en": "A Study on the Relative Importance of Risks in the Redevelopment Project: Focusing on Masan in Changwon Special City"},
+
+  {"authors": ["me", "sung"], "journal": "kres", "date": "2025.12", "vol": "43", "iss": "4", "pages": "377-397",
+   "doi": "10.37407/kres.2025.43.4.377", "kci": "ART003280034",
+   "ko": "미국의 상호관세부과 충격이 한국의 아파트가격에 미치는 영향: 수도권을 중심으로",
+   "en": "The Impact of U.S. Reciprocal Tariff Shocks on Apartment Prices in South Korea: Focusing on the Seoul Metropolitan Area"},
+
+  {"authors": ["me", "sung"], "journal": "hfr", "date": "2025.12", "vol": "9", "iss": "2", "pages": "103-129",
+   "doi": "10.52344/hfr.2025.9.2.103", "kci": "ART003288246",
+   "ko": "DSR(Debt Service Ratio) 규제가 임차권등기명령 건수에 미치는 영향에 관한 연구",
+   "en": "A Study on the Impact of Debt Service Ratio (DSR) Regulations on the Number of Leasehold Registration Orders"},
+
+  {"authors": ["me", "sung"], "journal": "huf", "date": "2025.12", "vol": "10", "iss": "2", "pages": "45-68",
+   "doi": "10.38100/jhuf.2025.10.2.45", "kci": "ART003285786",
+   "ko": "전세보증금 채무불이행이 경매건수에 미치는 영향: 수도권을 중심으로",
+   "en": "The effect of choense deposit defaults on the number of foreclosure auctions: Focusing on the Seoul metropolitan area"},
+
+  {"authors": ["me", "sung"], "journal": "rec", "date": "2025.12", "vol": "5", "iss": "4", "pages": "23-42",
+   "kci": "ART003285850",
+   "ko": "서울시 계약 종료시 보증금 미반환 임차불안이 묵시적 갱신 여부에 미치는 영향에 관한 연구",
+   "en": "A Study on the Impact of Tenant Anxiety on Implicit Renewal of Lease Contracts in Seoul"},
+
+  {"authors": ["kimmj", "me", "sung"], "journal": "kremr", "date": "2025.12", "vol": "32", "pages": "355-383",
+   "doi": "10.37642/JKREMR.2025.12.14", "kci": "ART003278057",
+   "ko": "임차인의 임차불안이 주거이동 의향에 미치는 영향에 관한 연구",
+   "en": "A study on the impact of tenants' rent insecurity on their intention to move"},
+
+  {"authors": ["me", "sung"], "journal": "rea", "date": "2025.11", "vol": "11", "iss": "3", "pages": "1-24",
+   "doi": "10.30902/jrea.2025.11.3.1", "kci": "ART003272158",
+   "ko": "스트레스 DSR 규제의 지역별 효과 분석: 서울시 강남3구·마용성·노도강을 중심으로",
+   "en": "Regional Effects of the Stress DSR Regulation: A Comparative Study of Seoul’s Three Gangnam Districts, Mayongseong, and Nodogang"},
+
+  {"authors": ["me", "sung"], "journal": "kres", "date": "2025.09", "vol": "43", "iss": "3", "pages": "95-113",
+   "doi": "10.37407/kres.2025.43.3.95", "kci": "ART003246168",
+   "ko": "서울시 보증금 미반환 임차불안이 임차권등기명령 건수에 미치는 영향에 관한 연구",
+   "en": "A Study on the Impact of Non-Return of Deposit-Related Tenancy Insecurity in Seoul on the Number of Leasehold Registration Orders"},
+
+  {"authors": ["me", "sung"], "journal": "lhr", "date": "2025.06", "vol": "16", "iss": "2", "pages": "69-88",
+   "doi": "10.5804/LHR.2025.16.2.69", "kci": "ART003215168",
+   "ko": "아파트 역전세가 전세보증사고에 미치는 영향에 관한 연구",
+   "en": "A Study on the Impact of Apartment Reverse Chonsei on Chonsei Guarantee Accidents"},
+
+  {"authors": ["me", "sung"], "journal": "kres", "date": "2025.06", "vol": "43", "iss": "2", "pages": "5-24",
+   "doi": "10.37407/kres.2024.43.2.5", "kci": "ART003214437",
+   "ko": "주택분 종합부동산세 세율 강화에 따른 아파트 매매가격 변화에 관한 연구",
+   "en": "Study on the change in apartment sales price due to the strengthening of the comprehensive real estate tax rate for housing"},
+
+  {"authors": ["me", "sung"], "journal": "rec", "date": "2025.06", "vol": "5", "iss": "2", "pages": "47-66",
+   "kci": "ART003218165",
+   "ko": "임대차계약 갱신시 월세비중에 영향을 미치는 요인에 관한 연구: 서울시를 중심으로",
+   "en": "An Analysis of Determinants of Monthly Rent Share in Lease Renewals: Evidence from Seoul"},
+
+  {"authors": ["me", "sung"], "journal": "reik", "date": "2025.03", "vol": "23", "iss": "1", "pages": "11-24",
+   "kci": "ART003188851",
+   "ko": "공시가격 현실화율의 변화가 수도권 아파트 매매가격에 미치는 영향에 관한 연구",
+   "en": "A study on the impact of changes in the publicly announced price realization rate on apartment sales prices in the metropolitan area"},
+
+  {"authors": ["me", "sung"], "journal": "rec", "date": "2024.12", "vol": "4", "iss": "4", "pages": "1-19",
+   "kci": "ART003152007",
+   "ko": "종합부동산세 주택분 기본공제 변화가 아파트 매매가격 변화에 미치는 영향에 관한 연구",
+   "en": "A study on the impact of changes in basic housing deduction for comprehensive real estate tax on changes in apartment sales prices"},
+
+  {"authors": ["kimmj", "me", "sung"], "journal": "rec", "date": "2024.12", "vol": "4", "iss": "4", "pages": "1-18",
+   "kci": "ART003151986",
+   "ko": "거시경제변수가 리츠수익률에 미치는 영향에 관한 연구",
+   "en": "A study on the impact of macroeconomic variables on REITs rates of return"},
+
+  {"authors": ["me", "sung"], "journal": "kres", "date": "2024.12", "vol": "42", "iss": "4", "pages": "195-212",
+   "doi": "10.37407/kres.2024.42.4.195", "kci": "ART003152899",
+   "ko": "COVID-19 확진자 사망률에 따른 동태적 변화가 아파트 매매가격에 미치는 영향에 관한 연구",
+   "en": "A study on the impact of dynamic changes in the death rate of confirmed COVID-19 patients on apartment sales prices"},
+
+  {"authors": ["me", "sung"], "journal": "rec", "date": "2024.09", "vol": "4", "iss": "3", "pages": "49-74",
+   "kci": "ART003121644",
+   "ko": "도시재생 뉴딜사업의 상대적 리스크에 관한 연구: 창원특례시를 중심으로",
+   "en": "A Study on the Relative Risks of Urban Regeneration New Deal Projects: Centered on Changwon City"},
+
+  {"authors": ["me", "sung"], "journal": "reik", "date": "2024.09", "vol": "22", "iss": "3", "pages": "11-29",
+   "doi": "10.22313/reik.2024.22.3.11", "kci": "ART003124380",
+   "ko": "민간투자사업 리스크의 단계별 상대적 중요도에 관한 연구: 창원특례시를 중심으로",
+   "en": "A Study on the Relative Importance of Risks in Public–Private Partnerships: Focusing on the Changwon City"},
+
+  {"authors": ["bae", "me", "sung"], "journal": "rec", "date": "2024.09", "vol": "4", "iss": "3", "pages": "5-25",
+   "kci": "ART003121602",
+   "ko": "경상남도 지역별 아파트 매매가격 결정모형에 관한 연구: 창원시, 진주시, 김해시, 양산시의 비교를 중심으로",
+   "en": "A Study on the Apartment Sales Price Determination Model by Region in Gyeongsangnam-do: Focusing on the Comparison of Changwon-si, Jinju-si, Gimhae-si, and Yangsan-si"},
+
+  {"authors": ["me", "sung"], "journal": "as", "date": "2024.08", "vol": "23", "iss": "2", "pages": "129-156",
+   "kci": "ART003111655",
+   "ko": "DSR 정책특성이 아파트 매매가격에 미치는 영향에 관한 연구: 수도권을 중심으로",
+   "en": "A Study on the Impact of DSR Policy Characteristics on Apartment Sales Prices: Focus on the Seoul Metropolitan Area"}
+ ],
+
+ "proceedings": [
+  {"authors": ["me", "yoo"], "date": "2026",
+   "en": "Analysis of Urban Land Price Growth Trajectories in Pyeongtaek City: Focusing on Real Estate Development Project",
+   "venue_en": "Springer Proceedings in Business and Economics (EEEU 2025)",
+   "doi": "10.1007/978-981-95-6415-6_162"}
+ ],
+
+ "talks": [
+  {"date": "2025.12",
+   "title_ko": "부동산자산관리 플랫폼의 해외진출에 관한 연구",
+   "title_en": "Overseas Expansion of Real Estate Asset Management Platforms",
+   "venue_ko": "한국무역통상학회 학술대회 「AI 무역혁신과 디지털 통상질서의 진화」",
+   "venue_en": "Korea Research Association of International Commerce, Annual Conference"},
+  {"date": "2025.12",
+   "title_ko": "서울시 아파트 월세화의 지역별 결정요인과 변화: 강남3구·마용성·노도강을 중심으로",
+   "title_en": "Regional Determinants of the Shift to Monthly Rent in Seoul Apartments: Gangnam, Mayongseong and Nodogang",
+   "venue_ko": "한국주택학회 2025 하반기 학술대회, 건국대학교",
+   "venue_en": "Korean Association for Housing Policy Studies (한국주택학회), Fall Conference, Konkuk University"},
+  {"date": "2025.11",
+   "title_ko": "서울시의 임차불안이 묵시적 갱신 여부에 미치는 영향",
+   "title_en": "Tenant Insecurity and Implicit Lease Renewal in Seoul",
+   "venue_ko": "한국부동산융복합학회 2025 추계학술대회, 한성대학교",
+   "venue_en": "Korea Real Estate Convergence Society, Fall Conference, Hansung University"},
+  {"date": "2025.09",
+   "title_ko": "Analysis of Urban Land Price Growth Trajectories in Pyeongtaek City: Focusing on Real Estate Development Project",
+   "title_en": "Analysis of Urban Land Price Growth Trajectories in Pyeongtaek City: Focusing on Real Estate Development Project",
+   "venue_ko": "EEEU 2025 국제학술대회(Springer Nature)",
+   "venue_en": "EEEU 2025 International Conference (Springer Nature)"},
+  {"date": "2025.05",
+   "title_ko": "임대차계약 갱신시 월세비중에 영향을 미치는 요인 연구",
+   "title_en": "Determinants of the Monthly Rent Share in Lease Renewals",
+   "venue_ko": "한국부동산융복합학회 2025 춘계학술대회, 동국대학교",
+   "venue_en": "Korea Real Estate Convergence Society, Spring Conference, Dongguk University"}
+ ],
+
+ "projects": [
+  {"years": "2024",
+   "title_ko": "「창원시 도시재생 뉴딜사업 이대로 좋은가?」 연구 참여",
+   "title_en": "Urban Regeneration New Deal Projects in Changwon: An Assessment (research participant)",
+   "sub_ko": "창원특례시의회 의원연구단체 도시발전연구회 연구용역",
+   "sub_en": "Commissioned by the Urban Development Research Group, Changwon Special City Council"},
+  {"years": "2023",
+   "title_ko": "「창원시 민간투자사업 실태파악 및 대안에 관한 연구」 연구 참여",
+   "title_en": "Private Investment Projects in Changwon: Current Status and Alternatives (research participant)",
+   "sub_ko": "창원특례시의회 의원연구단체 도시발전연구회 연구용역",
+   "sub_en": "Commissioned by the Urban Development Research Group, Changwon Special City Council"}
+ ],
+
+ "awards": [
+  {"date": "2026.11",
+   "name_ko": "최우수상(공동), 제5회 서울특별시의회 청년 학술논문 공모전",
+   "name_en": "Top Prize (co-recipient), 5th Youth Academic Paper Competition",
+   "by_ko": "서울특별시의회",
+   "by_en": "Seoul Metropolitan Council"},
+  {"date": "2026.11",
+   "name_ko": "우수상, 제18회 장애인고용패널 학술대회 우수대학원생 논문경진대회",
+   "name_en": "Excellence Award, Graduate Student Paper Competition, 18th Panel Survey of Employment for the Disabled Conference",
+   "by_ko": "한국장애인고용공단 고용개발원",
+   "by_en": "Employment Development Institute, Korea Employment Agency for Persons with Disabilities"},
+  {"date": "2025.12",
+   "name_ko": "우수논문상",
+   "name_en": "Best Paper Award",
+   "by_ko": "한국무역통상학회",
+   "by_en": "Korea Research Association of International Commerce"},
+  {"date": "2025.11",
+   "name_ko": "우수논문상",
+   "name_en": "Best Paper Award",
+   "by_ko": "한국부동산융복합학회",
+   "by_en": "Korea Real Estate Convergence Society"},
+  {"date": "2025.05",
+   "name_ko": "우수논문상",
+   "name_en": "Best Paper Award",
+   "by_ko": "한국부동산융복합학회",
+   "by_en": "Korea Real Estate Convergence Society"}
+ ],
+
+ "certs": [
+  {"date": "2024.06", "name_ko": "투자자산운용사", "name_en": "Certified Investment Manager",
+   "by_ko": "금융투자협회", "by_en": "Korea Financial Investment Association"},
+  {"date": "2018.04", "name_ko": "빌딩경영관리사", "name_en": "Certified Building Manager",
+   "by_ko": "한국산업교육원", "by_en": "Korea Industrial Education Institute"}
+ ],
+
+ "education": [
+  {"years": "2024 –",
+   "name_ko": "건국대학교 일반대학원 부동산학과 석박사통합과정",
+   "name_en": "Konkuk University, Integrated M.S.–Ph.D. Program, Department of Real Estate Studies",
+   "sub_ko": "세부전공 부동산금융·투자",
+   "sub_en": "Concentration: real estate finance and investment"},
+  {"years": "2018 – 2024",
+   "name_ko": "창신대학교 부동산금융학과 학사",
+   "name_en": "Changshin University, Bachelor's degree, Department of Real Estate Finance",
+   "sub_ko": "지도교수 성주한",
+   "sub_en": "Advisor: Joo Han Sung"}
+ ],
+
+ "interests": {
+  "en": [
+   "Rental housing markets and the shift from jeonse to monthly rent",
+   "Housing finance and credit regulation (DSR, mortgage-backed securities)",
+   "Tenant risk: deposit default, leasehold registration orders and lease renewal",
+   "Real estate taxation and housing prices",
+   "Land price dynamics and development projects"
+  ],
+  "ko": [
+   "임대주택시장과 전세의 월세화",
+   "주택금융과 대출 규제(DSR, 주택저당증권)",
+   "임차인 위험: 보증금 미반환, 임차권등기명령, 계약 갱신",
+   "부동산 세제와 주택가격",
+   "토지가격 변화와 개발사업"
+  ]
+ },
+
+ "text": {
+  "en": {
+   "title": "SungChan Kim · Real Estate Studies, Konkuk University",
+   "meta": "SungChan Kim, integrated M.S.–Ph.D. student in Real Estate Studies at Konkuk University. Research on housing finance, rental markets and real estate policy in Korea.",
+   "role": "Integrated M.S.–Ph.D. Student · Department of Real Estate Studies, Konkuk University, Seoul",
+   "bio": "I study how credit regulation, taxation and tenant risk shape housing prices and the rental market in Korea. Most of my work uses panel and time-series data on housing transactions, lease contracts and court records.",
+   "nav_label": "Sections",
+   "nav_research": "Research", "nav_pubs": "Publications", "nav_talks": "Presentations",
+   "nav_projects": "Projects", "nav_awards": "Awards", "nav_edu": "Education",
+   "h_research": "Research Interests", "h_pubs": "Publications",
+   "h_journal": "Refereed Journal Articles (KCI)", "h_proc": "Conference Proceedings",
+   "h_talks": "Conference Presentations", "h_projects": "Research Projects",
+   "h_awards": "Awards", "h_certs": "Certifications", "h_edu": "Education",
+   "count": "{n} articles in KCI-indexed journals (one forthcoming), {first} as first or sole author.",
+   "aka": "Also published as Seong Chan Kim or Sung-Chan Kim.",
+   "updated": "Last updated"
+  },
+  "ko": {
+   "title": "김성찬 · 건국대학교 부동산학과",
+   "meta": "건국대학교 부동산학과 석박사통합과정 김성찬. 주택금융, 임대차시장, 부동산 정책을 연구합니다.",
+   "role": "건국대학교 일반대학원 부동산학과 석박사통합과정",
+   "bio": "대출 규제와 세제, 임차인의 보증금 위험이 주택가격과 임대차시장에 미치는 영향을 연구합니다. 주택 거래, 임대차 계약, 법원 등기 자료를 패널·시계열 모형으로 분석해 왔습니다.",
+   "nav_label": "목차",
+   "nav_research": "연구분야", "nav_pubs": "논문", "nav_talks": "학술발표",
+   "nav_projects": "연구용역", "nav_awards": "수상", "nav_edu": "학력",
+   "h_research": "연구분야", "h_pubs": "논문",
+   "h_journal": "학술지 논문(KCI)", "h_proc": "국제학술대회 논문집",
+   "h_talks": "학술발표", "h_projects": "연구용역",
+   "h_awards": "수상", "h_certs": "자격", "h_edu": "학력",
+   "count": "KCI 등재(후보)지 논문 {n}편(게재 예정 1편 포함), 이 가운데 제1·단독저자 {first}편.",
+   "aka": "영문 표기는 SungChan Kim이며, 논문에 따라 Seong Chan Kim, Sung-Chan Kim으로도 실렸습니다.",
+   "updated": "최종 수정"
+  }
+ }
+}
