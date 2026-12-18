@@ -1,0 +1,46 @@
+name: Build site
+
+# Rebuilds index.html and ko/index.html whenever _build/data.json (or the build
+# script) changes on main, so the data file can be edited directly on github.com.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "_build/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check that data.json is valid JSON
+        run: python -X utf8 -c "import json; json.load(open('_build/data.json', encoding='utf-8'))"
+
+      - name: Build pages
+        run: python -X utf8 _build/build.py
+
+      - name: Commit rebuilt pages
+        run: |
+          if git diff --quiet -- index.html ko/index.html; then
+            echo "Pages already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html ko/index.html
+          git commit -m "Rebuild pages from data.json"
+          git push
