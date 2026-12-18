@@ -182,6 +182,11 @@
  ],
 
  "awards": [
+  {"date": "2026.12",
+   "name_ko": "우수상, 2026년 HF 우수논문",
+   "name_en": "Excellence Award, 2026 HF Outstanding Paper Awards (Housing Finance Research)",
+   "by_ko": "한국주택금융공사 주택금융연구원",
+   "by_en": "Housing Finance Research Institute, Korea Housing Finance Corporation (HF)"},
   {"date": "2026.11",
    "name_ko": "최우수상(공동), 제5회 서울특별시의회 청년 학술논문 공모전",
    "name_en": "Top Prize (co-recipient), 5th Youth Academic Paper Competition",
